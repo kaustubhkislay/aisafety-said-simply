@@ -202,6 +202,37 @@ export const resources: Resource[] = [
   },
 ];
 
+export type Role = {
+  title: string;
+  summary: string;
+  /** e.g. "Volunteer · Remote · 5–15 hours a week" */
+  terms?: string;
+  apply: string;
+  description: string;
+};
+
+/** Open roles, shown on /careers and in the "Join us" call-outs. */
+export const roles: Role[] = [
+  {
+    title: "Short Video Creator",
+    summary:
+      "Turn one AI safety question into a short video for someone new to the topic. You'll write the script from our research notes, storyboard it, then film, animate or screen-record, edit and caption it, with a reviewer from first script to final cut.",
+    terms: "Volunteer · Remote · 5–15 hours a week",
+    apply: "https://forms.fillout.com/t/99xirupf6sus",
+    description:
+      "https://docs.google.com/document/d/1DZCKZmeaSRnsJntRcCB4KQrRK62tWS-4BXDrHdWWjbo/edit?usp=sharing",
+  },
+  {
+    title: "Explainer Writer",
+    summary:
+      "Research and write concise explainers on AI safety topics, with editorial support from our team. You will receive authorship credit for the explainers you write. Each piece takes up to three weeks, from research to final edits.",
+    terms: "Volunteer · Remote · 5–15 hours a week",
+    apply: "https://forms.fillout.com/t/iiTZxSnf9tus",
+    description:
+      "https://docs.google.com/document/d/1qVayZeIUpKDIa7NQgneNNaFxvQI3dYxt6IwctKqUecM/edit?usp=sharing",
+  },
+];
+
 export type FaqItem = { q: string; a: string };
 
 export const faq: FaqItem[] = [

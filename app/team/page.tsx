@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import CopyEmailButton from "@/components/CopyEmailButton";
 import Footer from "@/components/Footer";
+import JoinUs from "@/components/JoinUs";
 import { site, team, mentees } from "@/content";
 import { pageFonts } from "@/lib/pageFonts";
 
@@ -138,6 +139,7 @@ export default function Team() {
         </div>
       </section>
 
+      <JoinUs />
       <Footer />
     </main>
   );

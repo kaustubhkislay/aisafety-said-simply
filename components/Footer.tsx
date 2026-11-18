@@ -38,7 +38,7 @@ export default function Footer() {
               Resources
             </Link>
             <Link href="/careers" className="text-cream opacity-90 hover:underline">
-              Careers
+              Get involved
             </Link>
             <a
               href={`mailto:${site.contactEmail}`}

@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import Why from "@/components/Why";
 import Library from "@/components/Library";
 import Resources from "@/components/Resources";
+import JoinUs from "@/components/JoinUs";
 import Faq from "@/components/Faq";
 import Footer from "@/components/Footer";
 import { pageFonts } from "@/lib/pageFonts";
@@ -18,6 +19,7 @@ export default function Home() {
         <Why />
         <Library />
         <Resources />
+        <JoinUs />
         <Faq />
       </div>
       <Footer />
