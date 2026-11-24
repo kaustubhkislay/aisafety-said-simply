@@ -30,8 +30,8 @@ export type LibraryItem = {
   /** Question-phrased search aliases, e.g. "can AI pretend to be safe?" */
   aliases?: string[];
   readingMinutes?: number;
-  /** Writer's name, matching an entry in `team` (linked from the byline). */
-  author?: string;
+  /** Writer's name(s), each matching an entry in `team` (linked from the byline). */
+  author?: string | string[];
   /** ISO date of last substantive update, e.g. "2026-08-29". */
   updated?: string;
   /** Path under /public to a thumbnail for the library page, e.g. a key figure. */
@@ -263,6 +263,22 @@ export const faq: FaqItem[] = [
 ];
 
 export const library: LibraryItem[] = [
+  {
+    title: "California AI Safety Non-Negotiables",
+    articleTitle: "AI Safety in 2026 and Beyond: Non-Negotiables",
+    hook: "The highest-priority policy suggestions from Governor Newsom's sweeping AI safety framework.",
+    formats: ["Explainer"],
+    audiences: ["Policymakers"],
+    topics: ["Policy"],
+    aliases: ["what is in Newsom's AI safety framework?", "what should California's AI special session pass?", "what are independent verification organizations?"],
+    status: "live",
+    slug: "newsom-non-negotiables",
+    author: ["Christine Corry", "Kaustubh Kislay"],
+    readingMinutes: 5,
+    updated: "2026-11-24",
+    image: "/library/newsom-non-negotiables/thumb.svg",
+    shareImage: "/library/newsom-non-negotiables/og.png",
+  },
   {
     title: "Reward Hacking",
     articleTitle: "Your AIs don't do what you want. This is really bad",

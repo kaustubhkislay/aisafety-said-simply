@@ -53,7 +53,7 @@ function formatDate(iso: string) {
 function Entry({ item }: { item: LibraryItem }) {
   const meta = [
     item.updated && formatDate(item.updated),
-    item.author,
+    [item.author].flat().join(" and "),
     !item.slug && item.url && new URL(item.url).hostname,
     item.readingMinutes && `${item.readingMinutes} min read`,
   ].filter(Boolean);

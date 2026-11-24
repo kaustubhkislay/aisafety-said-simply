@@ -102,7 +102,7 @@ export default async function TopicPage({
   const { default: Body } = await import(`@/content/library/${slug}.mdx`);
   const sections = await readSections(slug);
 
-  const author = team.find((member) => member.name === item?.author);
+  const authors = [item?.author ?? []].flat();
   const meta = [
     item?.readingMinutes ? `${item.readingMinutes} min read` : null,
     item?.updated ? `Updated ${formatUpdated(item.updated)}` : null,
@@ -114,17 +114,26 @@ export default async function TopicPage({
       <Toc sections={sections} />
       <article className="writeup w-full">
         <h1 id="top">{item?.articleTitle ?? item?.title ?? "Template"}</h1>
-        {item?.author && (
+        {authors.length > 0 && (
           <p className="byline">
             by{" "}
-            {author?.website || author?.url ? (
-              <a href={author.website ?? author.url} target="_blank" rel="noopener noreferrer">
-                {item.author}
-              </a>
-            ) : (
-              item.author
-            )}
-            {item.updated && `, ${formatDay(item.updated)}`}
+            {authors.map((name, i) => {
+              const member = team.find((m) => m.name === name);
+              const link = member?.website ?? member?.url;
+              return (
+                <span key={name}>
+                  {i > 0 && " and "}
+                  {link ? (
+                    <a href={link} target="_blank" rel="noopener noreferrer">
+                      {name}
+                    </a>
+                  ) : (
+                    name
+                  )}
+                </span>
+              );
+            })}
+            {item?.updated && `, ${formatDay(item.updated)}`}
           </p>
         )}
         {item?.parts?.length ? (
