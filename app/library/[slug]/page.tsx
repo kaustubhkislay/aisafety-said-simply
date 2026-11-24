@@ -83,11 +83,14 @@ async function readSections(slug: string) {
     path.join(process.cwd(), "content/library", `${slug}.mdx`),
     "utf8",
   );
-  return Array.from(source.matchAll(/^(##|###) (.+)$/gm), ([, hashes, label]) => ({
+  const sections = Array.from(source.matchAll(/^(##|###) (.+)$/gm), ([, hashes, label]) => ({
     id: slugify(label.trim()),
     label: label.trim(),
     sub: hashes === "###",
   }));
+  // Prose before the first heading (ignoring imports) gets an "Introduction" entry.
+  const lead = source.split(/^#{2,3} /m)[0].replace(/^import .*$/gm, "");
+  return { sections, intro: lead.trim().length > 0 };
 }
 
 export default async function TopicPage({
@@ -100,7 +103,7 @@ export default async function TopicPage({
   if (!item && !DRAFT_SLUGS.includes(slug)) notFound();
 
   const { default: Body } = await import(`@/content/library/${slug}.mdx`);
-  const sections = await readSections(slug);
+  const { sections, intro } = await readSections(slug);
 
   const authors = [item?.author ?? []].flat();
   const meta = [
@@ -111,7 +114,7 @@ export default async function TopicPage({
 
   return (
     <main className={`flex min-h-full flex-col ${fontVariables}`}>
-      <Toc sections={sections} />
+      <Toc sections={sections} intro={intro} />
       <article className="writeup w-full">
         <h1 id="top">{item?.articleTitle ?? item?.title ?? "Template"}</h1>
         {authors.length > 0 && (
