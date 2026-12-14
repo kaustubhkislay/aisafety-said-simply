@@ -1,10 +1,11 @@
 import Link from "next/link";
 import BrandLogo from "@/components/BrandLogo";
+import SocialLinks from "@/components/SocialLinks";
 import { site } from "@/content";
 
 export default function Footer() {
   return (
-    <footer className="mt-auto bg-ink">
+    <footer className="mt-auto bg-ink text-cream">
       <div className="mx-auto max-w-5xl px-6 py-10">
         <div className="flex flex-wrap items-start justify-between gap-8">
           <div>
@@ -17,6 +18,7 @@ export default function Footer() {
             <p className="mt-3 max-w-sm text-xs leading-relaxed text-cream opacity-70">
               AI Safety Said Simply is now AI Said Simply. Our team and editorial focus remain the same.
             </p>
+            <SocialLinks />
           </div>
           <div className="flex flex-col gap-2 text-sm">
             <Link
