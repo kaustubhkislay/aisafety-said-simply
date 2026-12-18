@@ -43,7 +43,6 @@ export default function Careers() {
                 {role.title}
               </h2>
               <p className="mt-3 text-xs font-semibold uppercase tracking-[0.06em] text-hero-orange">{role.terms}</p>
-              <p className="mt-5 leading-relaxed text-muted">{role.summary}</p>
               <div className="mt-8 flex flex-wrap items-center gap-5">
                 <a
                   href={applicationUrl}

@@ -204,7 +204,6 @@ export const resources: Resource[] = [
 
 export type Role = {
   title: string;
-  summary: string;
   terms: string;
   description: string;
 };
@@ -215,16 +214,12 @@ export const applicationUrl = "https://forms.fillout.com/t/3wouJKExgzus";
 export const roles: Role[] = [
   {
     title: "Writer",
-    summary:
-      "Explain an AI safety concept, a research result or a policy proposal in plain language. You need a basic understanding of AI safety. You and our editors will choose the audience, format and length together.",
     terms: "Remote · $250 per completed explainer",
     description:
       "https://docs.google.com/document/d/124O4iPYet4ZjzPEP5tD6s57slH2dED6dGCovCrqChNU/edit",
   },
   {
     title: "Video Creator",
-    summary:
-      "Research, script and produce a short video that answers one AI safety question for a new audience. You’ll handle the full production, from the storyboard to the final captions. If you have a strong sample, you can learn the topic from our brief.",
     terms: "Remote · $250 per completed short video",
     description:
       "https://docs.google.com/document/d/1WEgetTW--krvxRSqiFM81gZ9HTfZVX1grTQNu2_EEDc/edit",
