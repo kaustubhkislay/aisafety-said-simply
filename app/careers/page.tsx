@@ -2,11 +2,9 @@ import { applicationUrl, roles, site } from "@/content";
 import { slugify } from "@/lib/slugify";
 import type { Metadata } from "next";
 import Footer from "@/components/Footer";
-import FormsEmbed from "@/components/FormsEmbed";
 import { pageFonts } from "@/lib/pageFonts";
 
-const description =
-  "Apply to AI Said Simply as a Writer or Video Creator. Both roles are remote. We pay $250 per completed explainer or short video.";
+const description = "Apply to AI Said Simply as a Writer or Video Creator.";
 
 export const metadata: Metadata = {
   title: `Get Involved — ${site.name}`,
@@ -28,22 +26,16 @@ export default function Careers() {
           <h1 className="font-display text-5xl font-medium tracking-[-0.05em] sm:text-6xl">
             Get Involved
           </h1>
-          <p className="mt-5 leading-relaxed text-muted">
-            Apply for one or both roles with a single application. Include your résumé and one work
-            sample for each role. We review applications as they arrive and reply within seven days.
-          </p>
         </header>
 
         {roles.map((role) => {
           const id = slugify(role.title);
           return (
             <section key={id} id={id} aria-labelledby={`${id}-heading`} className="mt-12 max-w-2xl sm:mt-16">
-              <span className="section-index text-muted">Open role</span>
               <h2 id={`${id}-heading`} className="text-3xl font-medium tracking-tight">
                 {role.title}
               </h2>
-              <p className="mt-3 text-xs font-semibold uppercase tracking-[0.06em] text-hero-orange">{role.terms}</p>
-              <div className="mt-8 flex flex-wrap items-center gap-5">
+              <div className="mt-5 flex flex-wrap items-center gap-5">
                 <a
                   href={applicationUrl}
                   target="_blank"
@@ -65,15 +57,6 @@ export default function Careers() {
             </section>
           );
         })}
-
-        <section
-          id="join-team"
-          aria-label="Expression of interest"
-          className="mt-16 max-w-2xl sm:mt-20"
-        >
-          <span className="section-index text-muted">Expression of interest</span>
-          <FormsEmbed />
-        </section>
       </div>
       <Footer />
     </main>

@@ -204,7 +204,6 @@ export const resources: Resource[] = [
 
 export type Role = {
   title: string;
-  terms: string;
   description: string;
 };
 
@@ -214,13 +213,11 @@ export const applicationUrl = "https://forms.fillout.com/t/3wouJKExgzus";
 export const roles: Role[] = [
   {
     title: "Writer",
-    terms: "Remote · $250 per completed explainer",
     description:
       "https://docs.google.com/document/d/124O4iPYet4ZjzPEP5tD6s57slH2dED6dGCovCrqChNU/edit",
   },
   {
     title: "Video Creator",
-    terms: "Remote · $250 per completed short video",
     description:
       "https://docs.google.com/document/d/1WEgetTW--krvxRSqiFM81gZ9HTfZVX1grTQNu2_EEDc/edit",
   },
