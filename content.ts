@@ -205,31 +205,29 @@ export const resources: Resource[] = [
 export type Role = {
   title: string;
   summary: string;
-  /** e.g. "Volunteer · Remote · 5–15 hours a week" */
-  terms?: string;
-  apply: string;
+  terms: string;
   description: string;
 };
+
+export const applicationUrl = "https://forms.fillout.com/t/3wouJKExgzus";
 
 /** Open roles, shown on /careers and in the "Join us" call-outs. */
 export const roles: Role[] = [
   {
-    title: "Short Video Creator",
+    title: "Writer",
     summary:
-      "Turn one AI safety question into a short video for someone new to the topic. You'll write the script from our research notes, storyboard it, then film, animate or screen-record, edit and caption it, with a reviewer from first script to final cut.",
-    terms: "Volunteer · Remote · 5–15 hours a week",
-    apply: "https://forms.fillout.com/t/99xirupf6sus",
+      "Explain an AI safety concept, a research result or a policy proposal in plain language. You need a basic understanding of AI safety. You and our editors will choose the audience, format and length together.",
+    terms: "Remote · $250 per completed explainer",
     description:
-      "https://docs.google.com/document/d/1DZCKZmeaSRnsJntRcCB4KQrRK62tWS-4BXDrHdWWjbo/edit?usp=sharing",
+      "https://docs.google.com/document/d/124O4iPYet4ZjzPEP5tD6s57slH2dED6dGCovCrqChNU/edit",
   },
   {
-    title: "Explainer Writer",
+    title: "Video Creator",
     summary:
-      "Research and write concise explainers on AI safety topics, with editorial support from our team. You will receive authorship credit for the explainers you write. Each piece takes up to three weeks, from research to final edits.",
-    terms: "Volunteer · Remote · 5–15 hours a week",
-    apply: "https://forms.fillout.com/t/iiTZxSnf9tus",
+      "Research, script and produce a short video that answers one AI safety question for a new audience. You’ll handle the full production, from the storyboard to the final captions. If you have a strong sample, you can learn the topic from our brief.",
+    terms: "Remote · $250 per completed short video",
     description:
-      "https://docs.google.com/document/d/1qVayZeIUpKDIa7NQgneNNaFxvQI3dYxt6IwctKqUecM/edit?usp=sharing",
+      "https://docs.google.com/document/d/1WEgetTW--krvxRSqiFM81gZ9HTfZVX1grTQNu2_EEDc/edit",
   },
 ];
 

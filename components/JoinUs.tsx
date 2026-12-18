@@ -9,7 +9,7 @@ export default function JoinUs() {
         <div className="max-w-2xl">
           <h2 className="font-display text-3xl font-medium tracking-[-0.01em] text-ink">Get involved</h2>
           <p className="mt-3 leading-relaxed text-ink">
-            We&rsquo;re looking for volunteers to help explain AI safety.
+            Help people understand AI safety. We pay $250 per completed explainer or short video.
           </p>
           <p className="mt-2 leading-relaxed text-ink">
             Open roles: <span className="font-semibold">{roles.map((r) => r.title).join(", ")}</span>

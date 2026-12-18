@@ -9,9 +9,10 @@ export default function FormsEmbed() {
 
   return (
     <div className="max-w-3xl">
-      <h2 className="text-3xl font-medium tracking-tight">Join our team</h2>
+      <h2 className="text-3xl font-medium tracking-tight">Other ways to contribute</h2>
       <p className="mt-3 mb-8 max-w-2xl leading-relaxed text-muted">
-        Tell us a little about yourself and how you would like to contribute.
+        Have a different project in mind? Tell us about it here. For the Writer or Video Creator
+        roles, use the Fillout application above.
       </p>
       {status === "done" ? (
         <p role="status">Thank you. We have received your expression of interest.</p>
