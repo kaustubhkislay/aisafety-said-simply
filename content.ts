@@ -182,17 +182,21 @@ export type Resource = {
   href?: string;
 };
 
-export const resources: Resource[] = [
+export const careerGuide = {
+  title: "8 ways to get involved in AI safety",
+  description:
+    "You can test AI systems, shape policy, or explain risks to others. Find a first step that fits your skills.",
+  mapHref: "/resources/career-map",
+  videoId: "-95jMiZiDB0",
+  videoTitle: "So you want to save humanity from AI? 8 ways how",
+};
+
+export const otherResources: Resource[] = [
   {
     title: "Media Guide",
     description:
       "How to handle a press request: when to say yes, how to prepare, and what to do afterward.",
     href: "/resources/media-guide",
-  },
-  {
-    title: "Career Map",
-    description: "Where you could fit in AI safety, whatever your background, and how to take the first step.",
-    href: "/resources/career-map",
   },
   {
     title: "U.S. AI Policy Resources",

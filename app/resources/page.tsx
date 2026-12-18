@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Footer from "@/components/Footer";
-import { resources, site } from "@/content";
-import ResourceCard from "@/components/ResourceCard";
+import { site } from "@/content";
+import { ResourceList } from "@/components/Resources";
 import { pageFonts } from "@/lib/pageFonts";
 
 const description =
-  "Guides, maps and reading lists from AI Said Simply for people working on or around AI safety.";
+  "Watch our video on eight ways to get involved in AI safety. Explore the Career Map, media guide, and U.S. policy resources.";
 
 export const metadata: Metadata = {
   title: `Resources — ${site.name}`,
@@ -28,13 +28,9 @@ export default function Resources() {
             Resources
           </h1>
         </header>
-        <ul className="mt-12 grid gap-4 sm:mt-16 sm:grid-cols-2 lg:grid-cols-3">
-          {resources.map((resource) => (
-            <li key={resource.title}>
-              <ResourceCard resource={resource} />
-            </li>
-          ))}
-        </ul>
+        <div className="mt-12 sm:mt-16">
+          <ResourceList />
+        </div>
       </div>
       <Footer />
     </main>
