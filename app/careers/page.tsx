@@ -67,19 +67,6 @@ export default function Careers() {
           );
         })}
 
-        <section className="mt-12 max-w-2xl" aria-labelledby="eligibility">
-          <h2 id="eligibility" className="text-2xl font-medium tracking-tight">
-            Who can apply?
-          </h2>
-          <p className="mt-3 leading-relaxed text-muted">
-            You must be at least 18 and live in a country where we can send payments.
-            You don&rsquo;t need a university affiliation.
-          </p>
-          <p className="mt-3 leading-relaxed text-muted">
-            The next step is an unpaid 60-minute work test. We use it only to evaluate your application.
-          </p>
-        </section>
-
         <section
           id="join-team"
           aria-label="Expression of interest"
